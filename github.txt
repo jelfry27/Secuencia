@@ -3,3 +3,6 @@ SEGUNDO COMMIT
 TERCER COMMIT
 CUARTO COMMIT
 QUINTO COMMIT
+
+#git log --oneline
+#git commit --amend
